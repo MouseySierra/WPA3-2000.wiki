@@ -1,7 +1,5 @@
 Welcome to the WPA3-2000 Project Wiki!
 
-### Specific NT version pages
-[]()
-[]()
-[]()
-[]()
+#
+
+You can also refer to: for stuff.
